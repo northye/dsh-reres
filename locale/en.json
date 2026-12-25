@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ReRes request mapping",
+    "description": "Rewrite browser requests with ReRes-compatible rules: match a URL with a regular expression and map it to another HTTP(S) URL or to local files and directories. The reres tool manages, imports and exports ReResSetting.json rules, previews matches and opens a dedicated Edge/Chrome window where interception is active. HTTPS responses are replaced inside the browser, so no system proxy or CA certificate is needed. Only that dedicated browser profile is affected; DSH's own network, the built-in sidebar browser and other browsers are not. The profile starts without your normal browser logins; sign in there if the target site requires it."
+  }
+}

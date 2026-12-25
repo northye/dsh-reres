@@ -1,0 +1,46 @@
+{
+  "name": "dsh-reres",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReRes-compatible request mapping for DeepSeek Harness: rewrite browser requests to another URL or to local files/directories in a dedicated Edge/Chrome window, managed through the reres agent tool.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test:unit": "node --test test/rules.test.mjs test/plugin.test.mjs test/manifest.test.mjs",
+    "test:e2e": "node --test test/browser.test.mjs",
+    "test": "node --test test/rules.test.mjs test/plugin.test.mjs test/manifest.test.mjs test/browser.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "reres",
+    "reverse-engineering",
+    "request-mapping",
+    "response-override",
+    "cdp"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
